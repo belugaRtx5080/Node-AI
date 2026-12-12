@@ -1,0 +1,19 @@
+[package]
+name = "nodeai"
+version = "1.0.1"
+edition = "2021"
+description = "NodeAI - local AI usage analytics dashboard"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+crossterm = "0.29"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 2
+lto = "thin"
