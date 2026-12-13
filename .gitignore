@@ -1,0 +1,14 @@
+# Rust build folder
+/target/
+target/
+
+# Database files (ignores .db in the root and all subfolders)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Editor & OS files
+.zed/
+.DS_Store
