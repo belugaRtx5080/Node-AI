@@ -12,3 +12,4 @@ target/
 # Editor & OS files
 .zed/
 .DS_Store
+*.jsonl
